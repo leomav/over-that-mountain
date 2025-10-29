@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en-GR">
+  <head>
+    <meta charset="utf-8" />
+
+    <link rel="icon" href="/assets/images/pictures/overthemountain.png" />
+    <link rel="stylesheet" type="text/css" href="/index.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="//fonts.googleapis.com/css?family=EB+Garamond"
+    />
+  </head>
+  <body>
+    <div id="page-container">
+      <header>
+        <nav>
+          <table>
+            <tr id="nav-row">
+              <td><a href="/assets/html/about.html">About</a></td>
+              <td>
+                <a href="/index.html"
+                  ><img
+                    width="400px"
+                    height="60px"
+                    src="/assets/images/pictures/logo.svg"
+                /></a>
+              </td>
+              <td><a href="/assets/html/research.html">The Research</a></td>
+            </tr>
+          </table>
+          <!-- <ul>
+            <li><a href="/assets/html/about.html">About</a></li>
+            <li id="title">
+              <a href="/index.html"
+                ><img
+                  width="400px"
+                  height="60px"
+                  src="/assets/images/pictures/logo.svg"
+              /></a>
+            </li>
+            <li><a href="/assets/html/research.html">The Research</a></li>
+          </ul> -->
+        </nav>
+      </header>
+
+      <div class="content-wrap">
+        <ul>
+          <li>
+            <div class="natalias-container">
+              <div
+                id="songs-container"
+                class="songs-container"
+                onmousemove="update_cursor(this.id)"
+              >
+                <img
+                  class="song-image large-image"
+                  id="large"
+                  src="/assets/images/songs/large/L_01.webp"
+                  onclick="change_song(this.id)"
+                />
+                <img
+                  class="song-image medium-image"
+                  id="medium"
+                  src="/assets/images/songs/medium/m-01.webp"
+                  onclick="change_song(this.id)"
+                />
+                <img
+                  class="song-image small-image"
+                  id="small"
+                  src="/assets/images/songs/small/s-1.webp"
+                  onclick="change_song(this.id)"
+                />
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="comic-buttons-container">
+              <button onclick="shuffle(true)">
+                <img
+                  width="50px"
+                  height="50px"
+                  src="/assets/images/pictures/restart.svg"
+                />
+              </button>
+              <button onclick="shuffle(false)">
+                <img
+                  width="50px"
+                  height="50px"
+                  src="/assets/images/pictures/shuffle.svg"
+                />
+              </button>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="vertical-spacer"></div>
+
+      <footer>
+        <ul>
+          <li>
+            <a href="https://www.instagram.com/natalie_mavrota/"
+              >© Natalie Mavrota 2022</a
+            >
+          </li>
+          <li>Code by Leonidas Mavrotas</li>
+        </ul>
+      </footer>
+    </div>
+
+    <script src="/assets/js/functions.js"></script>
+  </body>
+</html>
